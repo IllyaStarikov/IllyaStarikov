@@ -6,10 +6,10 @@
     "commits": 184
   },
   "IllyaStarikov/.dotfiles": {
-    "head": "8de8e86f4833e4946b0dc6810b2ea6f38f5046c6",
-    "add": 2157571,
-    "del": 2106398,
-    "commits": 1351
+    "head": "625fa4a2a5b25eb5cbb3c44effd7d9df7b2ef1a4",
+    "add": 2157667,
+    "del": 2106403,
+    "commits": 1352
   },
   "IllyaStarikov/skeleton-files": {
     "head": "22651cdf2648304ce65c7a9194930587ad545be5",
@@ -72,7 +72,7 @@
     "commits": 32
   },
   "IllyaStarikov/IllyaStarikov": {
-    "head": "27ff854d6a5c09bfd61f864128238471f09022ec",
+    "head": "ee50131d3b401baa617cc9b7d7e1831cb1a9cdc7",
     "add": 2074,
     "del": 462,
     "commits": 15
@@ -126,7 +126,7 @@
     "commits": 1
   },
   "IllyaStarikov/eclecta": {
-    "head": "f2dfbef61081cd654929e0533b372034ebb33073",
+    "head": "d9624c71743ab5c7251735368e79e9e5d058086d",
     "add": 379945,
     "del": 51079,
     "commits": 136
